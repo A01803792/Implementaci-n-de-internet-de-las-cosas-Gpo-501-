@@ -13,10 +13,10 @@
 // ==========================================
 // 1. CONFIGURACIÓN WI-FI, HORA MÉXICO Y MQTT
 // ==========================================
-const char* ssid        = "Tec-IoT";
-const char* password    = "spotless.magnetic.bridge";
+const char* ssid        = "<SSID-NAME>";
+const char* password    = "<WIFI-PASSWORD>";
 
-const char* mqtt_server = "135.148.238.50";
+const char* mqtt_server = "<SERVER-IP>";
 const int   mqtt_port   = 1883;
 const char* mqtt_user   = "esp32";
 const char* mqtt_pass   = "esp32";
@@ -409,17 +409,17 @@ void dibujarCaritaFeliz(int cx, int cy, int r) {
   }
 }
 
+// Símbolo de emergencia: triángulo relleno con signo "!" recortado
 void dibujarSimboloAlerta() {
   u8g2.setDrawColor(1);
-  u8g2.drawDisc(22, 15, 6);
-  u8g2.drawBox(16, 15, 13, 32);
-  u8g2.drawDisc(15, 48, 8);
-  u8g2.drawDisc(29, 48, 8);
 
+  // Triángulo relleno (vértice arriba, base abajo) dentro del panel izquierdo (x 0..45)
+  u8g2.drawTriangle(22, 4, 2, 58, 42, 58);
+
+  // Signo de admiración en negro (recortado sobre el triángulo)
   u8g2.setDrawColor(0);
-  u8g2.drawLine(16, 19, 28, 19);
-  u8g2.drawLine(22, 9, 22, 12);
-  u8g2.drawLine(22, 47, 22, 56);
+  u8g2.drawBox(20, 18, 5, 22);   // Barra vertical del "!"
+  u8g2.drawBox(20, 45, 5, 5);    // Punto del "!"
   u8g2.setDrawColor(1);
 }
 

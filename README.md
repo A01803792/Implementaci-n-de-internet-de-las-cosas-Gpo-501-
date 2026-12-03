@@ -18,8 +18,7 @@ Documentación del prototipo VitaLink para monitorear la salud.
 
 ## Estructura
 
+- `/doc/`: avances de versiones del reporte y reporte final.
+- `/src/`: códigos finales usados en ESP-32 y backend de Node-RED.
 - `/tests/`: archivos de pruebas de funcionamiento por sensor con ESP-32.
-- `/fase1.pdf`: primera versión del reporte.
-- `/fase2.pdf`: segunda versión del reporte.
-- `/README.md`: documentación.
-
+- `/README.md`: descripción inicial en GitHub.
